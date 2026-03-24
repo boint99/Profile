@@ -7,10 +7,11 @@
 
 ## 🛠️ Skills
 
-* Backend: NodeJS, Django, REST API
+* Backend: NodeJS, REST API
 * Frontend: React, 
-* Database: PostgreSQL, MySQL
+* Database: PostgreSQL, MySQL. Redis
 * DevOps: Docker
+* Storage: MinIO
 * Network: CCNA
 
 ## 📂 Projects
