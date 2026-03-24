@@ -1,2 +1,30 @@
-# Profile
-This is my public profile.
+# 👋 Hi, I'm Tiểu Bối
+
+## 🚀 About Me
+
+* 💻 Backend Developer (NodeJS)
+* 🌐 Learning React + API Development
+
+## 🛠️ Skills
+
+* Backend: NodeJS, Django, REST API
+* Frontend: React, 
+* Database: PostgreSQL, MySQL
+* DevOps: Docker
+* Network: CCNA
+
+## 📂 Projects
+
+### 🔹 CRM Mini
+
+* Build API with NodeJS + Prisma
+* Authentication, CRUD, Upload file (MinIO)
+
+## 📫 Contact
+
+* Email: nguyentieuboi1999@gmail.com
+* GitHub: https://github.com/boint99
+
+## ⚡ Fun fact
+
+* I love coding + networking 🔥
