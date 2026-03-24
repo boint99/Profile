@@ -13,6 +13,7 @@
 * DevOps: Docker
 * Storage: MinIO
 * Network: CCNA
+* Language: Javascript
 
 ## 📂 Projects
 
